@@ -1,0 +1,7 @@
+rahul.sharma@example.com
+priya.dev@company.org
+john_doe123@gmail.com
+hr@myoffice.in
+support@example.co.in
+marketing.team@brandworks.com
+admin_office@services.net

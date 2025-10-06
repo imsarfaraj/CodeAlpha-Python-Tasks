@@ -1,0 +1,12 @@
+--- New Investment Session ---
+Apple: 3 shares X $120 = $360
+Microsoft: 2 shares X $320 = $640
+Total investment in this session: $1000
+
+--- New Investment Session ---
+Apple: 2 shares X $120 = $240
+Total investment in this session: $240
+
+--- New Investment Session ---
+Apple: 2 shares X $120 = $240
+Total investment in this session: $240

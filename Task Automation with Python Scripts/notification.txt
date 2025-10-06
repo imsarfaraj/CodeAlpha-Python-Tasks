@@ -1,0 +1,14 @@
+Hello Team,
+
+Below are the details for our internal communication list:
+
+* Project Manager: rahul.sharma@example.com
+* Developer: priya.dev@company.org
+* Tester: john_doe123@gmail.com
+* HR: hr@myoffice.in
+* Support: support@example.co.in
+* Marketing: marketing.team@brandworks.com
+* Admin: admin_office@services.net
+
+Thanks & Regards,
+Management Team
